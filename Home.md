@@ -1,1 +1,1 @@
-[Contributing](contributing.md)
+[Contributing](contributing)
